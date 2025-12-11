@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="furp-23-smr">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bin/furp-23-smr.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

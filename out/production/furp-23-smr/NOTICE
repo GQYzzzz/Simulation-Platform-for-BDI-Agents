@@ -1,0 +1,3 @@
+This software also used beanshell as external library.
+See beanshell's git hub repository (https://github.com/beanshell/beanshell) for more detail.
+beanshell is licensed under Apache License 2.0, You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0

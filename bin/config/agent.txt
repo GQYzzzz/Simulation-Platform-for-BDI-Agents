@@ -1,0 +1,5 @@
+Agent List
+
+red_agent:{Location:(2,4)},{Have:}
+blue_agent:{Location:(3,3)},{Have:wood}
+yellow_agent:{Location:(3,2)},{Have:wood,bed,iron axe}
